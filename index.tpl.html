@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SALUS · Grow one plant a day</title>
+<meta name="description" content="SALUS is one app for food, movement, focus and rest. Do all four in a day and a plant grows in your garden. Coming soon to Android and iPhone.">
+<meta property="og:title" content="SALUS · Grow one plant a day">
+<meta property="og:description" content="One app for food, movement, focus and rest. Every full day grows a plant. Coming soon to Android and iPhone.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="theme-color" content="#101C35">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="top-bar">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="36" height="36">SALUS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#four">The app</a></li>
+      <li><a href="#garden">Garden</a></li>
+      <li><a href="#plan">Plan</a></li>
+      <li><a href="#mind">Mind</a></li>
+      <li><a href="#circles">Circles</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn btn-gold" href="#contact">Join the waitlist</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="night hero">
+  {{HERO_STARS}}
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Coming soon · Android &amp; iPhone</span>
+      <h1 style="margin-top:14px">Grow one <em>plant</em> a day.</h1>
+      <p class="lead">SALUS is one app for food, movement, focus and rest. Eat well and the roots grow. Move and the leaves open. Focus and it flowers. Rest and it glows. Do all four, and a new plant joins your garden.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#contact">Join the waitlist</a>
+        <a class="btn btn-ghost" href="#four">See how it works</a>
+      </div>
+      <div class="trust"><span>No ads, ever</span><span>Built on published science</span><span>Your data, your control</span></div>
+    </div>
+    <div class="plant-stage">
+      {{HERO_PLANT}}
+      <div class="tag tag-rest" style="left:78%;top:0;animation-delay:3.4s"><small style="color:#C3B8F0">Rest</small><span>glows when you sleep well</span></div>
+      <div class="tag" style="left:78%;top:13%;animation-delay:2.8s"><small style="color:#AFC0F2">Mind</small><b>2 blooms</b><span>75 focus minutes</span></div>
+      <div class="tag" style="left:78%;top:49%;animation-delay:1.8s"><small style="color:#F0A58F">Move</small><b>6 leaves</b><span>8,120 steps</span></div>
+      <div class="tag" style="left:0;top:82%;animation-delay:1s"><small style="color:#E7B57A">Nourish</small><b>Deep roots</b><span>92 g protein</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Why SALUS</span>
+      <h2 style="margin-top:10px">Looking after yourself shouldn't take five apps.</h2>
+      <p>A calorie app, a step counter, a meditation app, a sleep tracker, a to-do list. Each one sees a slice of your day, and none of them sees you. SALUS puts the four things that matter most in one calm place, and gives them equal weight.</p>
+    </div>
+    <div class="stats">
+      <article class="stat reveal"><b>1 in 5</b><p>deaths worldwide in 2017 were linked to diet, about 11 million people.</p><p class="src"><a href="https://www.nutraingredients.com/Article/2019/04/05/Beyond-fat-and-sugar-Diets-low-in-whole-grains-fruit-and-nuts-associated-with-1-in-5-deaths">GBD 2017, The Lancet</a></p></article>
+      <article class="stat reveal"><b>58%</b><p>fewer new cases of type 2 diabetes in adults who changed both how they ate and how they moved.</p><p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/11832527/">Diabetes Prevention Program, NEJM 2002</a></p></article>
+      <article class="stat reveal"><b>10 years</b><p>of age-related attention decline, reversed in two weeks: the effect of blocking mobile internet in a 467-person trial.</p><p class="src"><a href="https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017">Castelo et al., PNAS Nexus 2025</a></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- THE FOUR -->
+<section id="four" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">One app, four equal parts</span>
+      <h2 style="margin-top:10px">Nourish. Move. Mind. Rest.</h2>
+      <p>Each part has its own space, built properly. Together they make your day, and your plant.</p>
+    </div>
+    <div class="four">
+      <article class="pillar reveal">
+        <div class="ic" style="background:#F1E6CB">{{IC:nourish:#7A4E17:26}}</div>
+        <h3>Nourish</h3>
+        <ul style="color:#4F5C55">
+          <li>Log by photo, voice or text: "two chapatis and paneer, less oil"</li>
+          <li>A bowl that fills as you eat, with protein, carbs, fat and fibre</li>
+          <li>Plans for fat loss, maintenance, recomp or muscle, or your coach's plan</li>
+          <li>Indian food database, oil slider, water glasses and smart nudges</li>
+        </ul>
+        <p class="grows" style="color:#7A4E17">Grows the roots</p>
+      </article>
+      <article class="pillar reveal">
+        <div class="ic" style="background:#F6DED6">{{IC:move:#9A3F28:26}}</div>
+        <h3>Move</h3>
+        <ul style="color:#4F5C55">
+          <li>Steps counted straight from your phone</li>
+          <li>Guided home workouts with a voice coach, no equipment needed</li>
+          <li>Plans for your goal, from first steps to strength, and gentle ones for elders</li>
+          <li>Your week measured against the WHO's 150 active minutes</li>
+        </ul>
+        <p class="grows" style="color:#9A3F28">Opens the leaves</p>
+      </article>
+      <article class="pillar reveal">
+        <div class="ic" style="background:#DDE4F6">{{IC:mind:#34509A:26}}</div>
+        <h3>Mind</h3>
+        <ul style="color:#4F5C55">
+          <li>Focus Mode: a seed grows into a flower while you stay on one task</li>
+          <li>Brain Gym: four short games that adapt to your level</li>
+          <li>A 60-second reset for the urge to scroll</li>
+          <li>Screen time, a 14-day phone challenge and your weekly Mind Score</li>
+        </ul>
+        <p class="grows" style="color:#34509A">Makes it flower</p>
+      </article>
+      <article class="pillar reveal">
+        <div class="ic" style="background:#E5E1F3">{{IC:rest:#54468F:26}}</div>
+        <h3>Rest</h3>
+        <ul style="color:#4F5C55">
+          <li>Good night and Good morning, and your sleep is logged</li>
+          <li>Sleep goals for your age, with a weekly pattern</li>
+          <li>11 breathing and meditation practices, with a safety check first</li>
+          <li>A gentle wind-down at your bedtime</li>
+        </ul>
+        <p class="grows" style="color:#54468F">Makes it glow</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GARDEN -->
+<section class="night" id="garden">
+  {{GARDEN_STARS}}
+  <div class="wrap garden-grid">
+    <div class="reveal">
+      <span class="kicker">Your garden</span>
+      <h2 style="margin-top:10px">Every full day grows a plant.</h2>
+      <p class="lead">Do all four in a day and a plant blooms in your garden. Partly done days leave a sprout. Miss a day and nothing is lost; your garden keeps every plant you've grown, and a new run starts tomorrow.</p>
+      <div class="map">
+        <span class="dot" style="background:#D69A52"></span><p><b>Roots</b> <span>· from eating well</span></p>
+        <span class="dot" style="background:#E07A5F"></span><p><b>Leaves</b> <span>· from moving</span></p>
+        <span class="dot" style="background:#8FA8F5"></span><p><b>Flowers</b> <span>· from focus</span></p>
+        <span class="dot" style="background:#9C8CE6"></span><p><b>Glow</b> <span>· from rest</span></p>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="field" id="field" aria-label="An example garden: 35 days, a 12-day streak">{{FIELD}}</div>
+      <div class="legend"><span>12 days in a row</span><span>·</span><span>Best run 12</span><span>·</span><span>26 plants grown</span><span style="color:#9EA6C2">(example)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section id="plan">
+  <div class="wrap plan-grid">
+    <div class="reveal">
+      <span class="kicker">Plan</span>
+      <h2 style="margin-top:10px">Say it like you'd tell a friend. SALUS remembers.</h2>
+      <p class="lead">To-dos, reminders and alarms live beside Today, on one timeline with a moving "now" line. Type or say what you need, and SALUS fills in the day, the time and how often.</p>
+      <ul class="ticks">
+        <li>Reminders and alarms ring on your phone, even with SALUS closed</li>
+        <li>Repeat once, every day, on weekdays or every Wednesday</li>
+        <li>Suggestions that fit your day, like eye breaks for desk work</li>
+        <li>Your next plan item shows on Today, so nothing slips</li>
+      </ul>
+    </div>
+    <div class="demo reveal" aria-label="Example of adding a reminder">
+      <div class="typing"><span id="typed"></span><span class="caret"></span></div>
+      <div class="chips" id="chips">
+        <span class="chip k">Reminder</span><span class="chip">Call Amma</span><span class="chip">Wednesday · 6:00 pm</span><span class="chip">Every week</span>
+      </div>
+      <div class="timeline">
+        <div class="trow"><time>6:30a</time><span class="n" style="background:#D4A64A"></span><span>Wake up<em>Alarm · weekdays</em></span><span class="sw" aria-label="On"></span></div>
+        <div class="trow"><time>7:00a</time><span class="n" style="background:#2F7A4E"></span><span style="color:#6E7A73;text-decoration:line-through">Revise Compiler Design<em style="text-decoration:none">To-do · 50 min focus</em></span><span class="box done" aria-label="Done"></span></div>
+        <div class="trow"><time>6:00p</time><span class="n" style="background:#6B5BB0"></span><span>Call Amma<em>Reminder · every Wednesday</em></span><span class="box" aria-label="Not done"></span></div>
+        <div class="trow"><time>10:30p</time><span class="n" style="background:#6B5BB0"></span><span>Phone out of bed<em>Reminder · every day</em></span><span class="box" aria-label="Not done"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MIND -->
+<section class="mind" id="mind">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Mind</span>
+      <h2 style="margin-top:10px">Get your attention back.</h2>
+      <p style="color:#B4BCD3">Mind has its own calm night world inside SALUS, designed for focus. No feeds, no noise.</p>
+    </div>
+    <div class="mind-grid">
+      <article class="glass reveal"><h3>Focus Mode</h3><p>Pick 10, 25, 50 or 90 minutes. A seed grows into a flower as the timer runs. Leave SALUS for more than 15 seconds and it wilts, but you can keep going.</p></article>
+      <article class="glass reveal"><h3>Brain Gym</h3><p>Colour Clash, Pattern Memory, Spot It and Quick Maths. Three a day, each 45 seconds, each adapting to your level.</p><p class="src">Games mostly improve the skill you practise (<a href="https://journals.sagepub.com/doi/10.1177/1529100616661983">Simons et al., 2016</a>), so SALUS treats them as a warm-up, not a cure.</p></article>
+      <article class="glass reveal"><h3>60-second reset</h3><p>Feel the urge to scroll? Three slow breaths, then choose: a short walk, water, or a page of a book. On iPhone, you can make Instagram open it first.</p></article>
+      <article class="glass reveal"><h3>14-day challenge</h3><p>Phone-free mornings, meals and bedtime in week one; offline evenings in week two. Gentler than a full break.</p><p class="src">Based on a two-week mobile-internet break that improved attention and wellbeing (<a href="https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017">PNAS Nexus 2025</a>).</p></article>
+      <article class="glass reveal"><h3>Screen time</h3><p>Add your daily total from your phone's Screen Time and see it against your own goal, day by day.</p></article>
+      <article class="glass reveal"><h3>Mind Score</h3><p>One weekly number built from focus, screen time, sleep, Brain Gym, movement and offline life, so focus is never about games alone.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR DAY -->
+<section id="you">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Shaped around your day</span>
+      <h2 style="margin-top:10px">A student and a nurse on night shift need different things.<span class="soon">Arriving before launch</span></h2>
+      <p>Tell SALUS what fills your day and your daily rhythm. Your focus sessions, breathing, movement, meals and reminders are shaped around it.</p>
+    </div>
+    <div class="who">
+      <article class="reveal"><h3>{{IC:book:#0E3B28}}Studying</h3><p>Exam countdowns, 50-minute study sessions, calming breaths before exams, phone out of bed at night.</p></article>
+      <article class="reveal"><h3>{{IC:desk:#0E3B28}}Desk work</h3><p>Eye breaks every 20 minutes, an hourly neck and back reset, long focus blocks and a shut-down routine.</p></article>
+      <article class="reveal"><h3>{{IC:shift:#0E3B28}}Shifts</h3><p>Your day starts when you wake, even at 8 pm. Protected sleep after nights and lighter meals overnight.</p></article>
+      <article class="reveal"><h3>{{IC:feet:#0E3B28}}On my feet</h3><p>Water through the day, leg recovery stretches and quick protein between tasks.</p></article>
+      <article class="reveal"><h3>{{IC:home:#0E3B28}}Running a home</h3><p>Short self-care breaks, family meal planning and shared lists with your Circle.</p></article>
+      <article class="reveal"><h3>{{IC:biz:#0E3B28}}Own business</h3><p>Focus blocks for big decisions, stress breathing and regular meals on busy days.</p></article>
+      <article class="reveal"><h3>{{IC:sun:#0E3B28}}Retired</h3><p>Balance and strength three days a week, memory games, walks and larger text.</p><p class="src" style="margin-top:6px"><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO physical activity guidance</a></p></article>
+      <article class="reveal"><h3>{{IC:gym:#0E3B28}}Training hard</h3><p>Protein targets, recovery days, sleep for performance and plans that progress.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CIRCLES -->
+<section id="circles" style="padding-top:0">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="kicker">Circles &amp; Champions</span>
+      <h2 style="margin-top:10px">Better with your people.</h2>
+      <p class="lead">Create private Circles with family, friends or your coach. Everything is opt-in: you choose who joins and what they see, and your weight is never shared.</p>
+      <div class="cards3">
+        <article><h3 style="font-size:18px">Family</h3><p>Cheer each other's streaks. Adults only at launch.</p></article>
+        <article><h3 style="font-size:18px">Coaches</h3><p>See every client's consistency at a glance.</p></article>
+        <article><h3 style="font-size:18px">Friends</h3><p>Weekly challenges for college, office or gym crews.</p></article>
+      </div>
+    </div>
+    <div class="board reveal">
+      <p style="font-weight:600;font-size:18px">Gym crew · this week</p>
+      <p class="src" style="margin:2px 0 8px">Example data. Consistency score out of 100.</p>
+      <div class="row"><span class="av">P</span><span>Priya<br><small class="src">34-day streak · protein 7/7</small></span><span class="score">96</span></div>
+      <div class="row"><span class="av" style="background:#DDE8DF;color:#2F7A4E">Y</span><span>You<br><small class="src">12-day streak · protein 6/7</small></span><span class="score">91</span></div>
+      <div class="row"><span class="av">R</span><span>Rahul<br><small class="src">9-day streak · protein 5/7</small></span><span class="score">84</span></div>
+      <table class="measure">
+        <tr><td>What's scored</td><td>Days logged, days inside your safe range, protein goal hit</td></tr>
+        <tr><td>Never counted</td><td>Body weight, weight lost, or eating the fewest calories. A day below your safety floor scores zero.</td></tr>
+        <tr><td>Champions</td><td>The top 10 worldwide each month get 50% off their next month. Opt-in, adults only, display name only.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="promises">
+      <article class="reveal"><h3 style="font-size:19px">No ads</h3><p>Not in any plan, ever.</p></article>
+      <article class="reveal"><h3 style="font-size:19px">Fair pricing</h3><p>From ₹49 a month, with a 7-day free trial.</p></article>
+      <article class="reveal"><h3 style="font-size:19px">Your data, your control</h3><p>Delete everything from inside the app, any time.</p></article>
+      <article class="reveal"><h3 style="font-size:19px">Safe by design</h3><p>Healthy minimums, breathing safety checks, and no rewards for eating less.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Plans</span>
+      <h2 style="margin-top:10px">Simple plans. Start with 7 days free.</h2>
+    </div>
+    <div class="prices">
+      <article class="price reveal">
+        <h3>Basic</h3><p class="src">Everything you need for your day</p>
+        <p class="amt">₹49 <small>/ month</small></p>
+        <ul><li>Nourish, Move, Mind and Rest</li><li>Your living garden and streaks</li><li>Plan: to-dos, reminders and alarms</li><li>Photo, voice and text food logging</li><li>Join a Circle when invited</li></ul>
+        <a class="btn btn-line" href="#contact">Join the waitlist</a>
+      </article>
+      <article class="price reveal">
+        <h3>Circles</h3><p class="src">Stay on track together</p>
+        <p class="amt">₹79 <small>/ month</small></p>
+        <ul><li>Everything in Basic</li><li>Create Circles for family, friends and coaches</li><li>Weekly Circle challenges</li><li>Enter Champions: top 10 get 50% off</li></ul>
+        <a class="btn btn-line" href="#contact">Join the waitlist</a>
+      </article>
+      <article class="price best reveal">
+        <span class="badge">7-day free trial</span>
+        <h3>AI Coach</h3><p class="src" style="color:#C3C8DA">Your personal coach</p>
+        <p class="amt">₹119 <small>/ month</small></p>
+        <ul><li>Everything in Circles</li><li>A personal AI coach for food, movement, focus and sleep</li><li>Daily check-ins and a weekly review</li><li>Adaptive targets that learn from you</li></ul>
+        <a class="btn btn-gold" href="#contact">Join the waitlist</a>
+      </article>
+    </div>
+    <p class="src" style="margin-top:16px">Prices shown for India and include taxes. Plans and prices may change before launch.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <div class="sec-head reveal"><span class="kicker">FAQ</span><h2 style="margin-top:10px">Questions people ask us.</h2></div>
+    <details><summary>When is SALUS launching?</summary><p>Soon, on Android first and then iPhone. Join the waitlist and you'll hear first.</p></details>
+    <details><summary>Do I have to do all four every day?</summary><p>No. Every part counts on its own and your plant grows a little with each one. Doing all four in a day grows a full plant in your garden. Missing a day never deletes anything.</p></details>
+    <details><summary>Will reminders and alarms really ring?</summary><p>Yes. They're scheduled on your own phone, so they work even when SALUS is closed. Alarms ring as a loud notification and repeat after 1 and 2 minutes.</p></details>
+    <details><summary>Is breathing practice safe for everyone?</summary><p>Most slow breathing is safe, but some techniques, like long breath holds, aren't right for everyone. SALUS asks a short safety question first and hides anything that isn't right for you. If you have a heart, lung or pregnancy-related condition, check with your doctor.</p></details>
+    <details><summary>How accurate is photo logging?</summary><p>AI photo estimates can miss hidden oil and portions, so SALUS always lets you adjust portions and oil before saving, and uses its own food database for the final numbers.</p></details>
+    <details><summary>Is SALUS a medical app?</summary><p>No. SALUS is a habit and wellbeing tracker, not a medical device, and it doesn't diagnose or treat any condition. Always plan your goals with your doctor.</p></details>
+    <details><summary>Can my family see my weight?</summary><p>Never. Circles show streaks, consistency and goal hits only, and you can leave a Circle at any time.</p></details>
+    <details><summary>Who can use SALUS?</summary><p>Adults aged 18 and over at launch.</p></details>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="sources" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="font-size:28px;margin-bottom:18px">The science behind SALUS</h2>
+    <ol>
+      <li><a href="https://www.nutraingredients.com/Article/2019/04/05/Beyond-fat-and-sugar-Diets-low-in-whole-grains-fruit-and-nuts-associated-with-1-in-5-deaths">GBD 2017 Diet Collaborators, The Lancet 2019</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/11832527/">Diabetes Prevention Program, NEJM 2002</a></li>
+      <li><a href="https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017">Castelo et al., blocking mobile internet, PNAS Nexus 2025</a></li>
+      <li><a href="https://journals.sagepub.com/doi/10.1177/1529100616661983">Simons et al., Do brain-training programs work? 2016</a></li>
+      <li><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO physical activity fact sheet</a></li>
+      <li><a href="https://www.cdc.gov/sleep/data-and-statistics/adults.html">CDC: sleep in adults</a></li>
+      <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">WHO healthy diet fact sheet</a></li>
+      <li><a href="https://www.nin.res.in/rdabook/brief_note.pdf">ICMR-NIN, Nutrient Requirements for Indians</a></li>
+      <li><a href="https://pure.psu.edu/en/publications/comparison-of-predictive-equations-for-resting-metabolic-rate-in-/">Frankenfield et al., 2005: resting energy equations</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/28642676/">ISSN position stand: protein and exercise, 2017</a></li>
+      <li><a href="https://www.healthday.com/health-news/nutrition/how-accurate-are-photo-based-calorie-apps-4-are-put-to-the-test">HealthDay: photo-based calorie apps tested</a></li>
+      <li><a href="https://www.theswaddle.com/health-tracking-apps-provide-a-worrying-pipeline-to-eating-disorders-better-tech-design-can-fix-that">The Swaddle: tracking apps and eating-disorder risk</a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="night contact" id="contact">
+  {{CONTACT_STARS}}
+  <div class="wrap reveal" style="position:relative">
+    <span class="kicker">Join the waitlist</span>
+    <h2 style="margin-top:10px">Plant your first seed.</h2>
+    <p class="lead" style="margin:16px auto 0">Want early access, have a feature idea, or are you a coach, college or company interested in working with us? Email us. A real person reads every message.</p>
+    <div class="mail"><span id="emailText">salus.team.healthapp@gmail.com</span><button class="btn btn-gold" id="copyBtn" style="height:46px">Copy email</button></div>
+    <span id="copied" aria-live="polite"></span>
+    <div class="cta">
+      <a class="btn btn-gold" href="mailto:salus.team.healthapp@gmail.com?subject=Join%20the%20SALUS%20waitlist">Join the waitlist</a>
+      <a class="btn btn-ghost" href="mailto:salus.team.healthapp@gmail.com?subject=Feature%20idea%20for%20SALUS">Suggest a feature</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/company/salus-app/">Follow on LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <a class="brand" href="#top" style="font-size:16px"><img src="assets/logo.svg" alt="" width="28" height="28">SALUS</a>
+    <span>Named after the Roman goddess of health. SALUS is not a medical device.</span>
+    <span><a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete account</a> · © <span id="year">2026</span> SALUS</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
