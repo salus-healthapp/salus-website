@@ -2,48 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Delete your account · SALUS</title>
 <meta name="description" content="How to delete your SALUS account and data.">
-<meta name="theme-color" content="#0B2219">
+<meta name="theme-color" content="#101C35">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<style>
-.legal{max-width:780px}
-.legal h1{font-size:clamp(34px,5vw,52px)}
-.legal h2{font-size:24px;margin-top:40px}
-.legal p,.legal li{font-size:17px;line-height:1.7;color:#2f3d35;margin-top:12px}
-.legal ul{padding-left:22px}
-.legal .updated{color:#6b7a71;font-size:15px;margin-top:10px}
-.legal .box{background:#F4EFE3;border-radius:18px;padding:20px 22px;margin-top:22px}
-.legal code{background:#F4EFE3;padding:2px 7px;border-radius:6px}
-</style>
 </head>
 <body>
-<header>
+<header class="scrolled" style="background:linear-gradient(180deg,#101C35,#2B3560)">
   <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">SALUS</a>
-    <div style="display:flex;gap:18px;font-weight:600;font-size:15px">
-      <a href="index.html" style="color:#F4EFE3">Home</a>
-      <a href="privacy.html" style="color:#F4EFE3">Privacy</a>
-      <a href="delete-account.html" style="color:#F4EFE3">Delete</a>
-    </div>
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36">SALUS</a>
+    <ul class="legal-nav">
+      <li><a href="index.html">Home</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="delete-account.html">Delete</a></li>
+    </ul>
   </nav>
 </header>
 <main>
-<section style="padding:64px 0 96px">
 <div class="wrap legal">
-
-<span class="eyebrow">Your data, your control</span>
-<h1>Delete your SALUS account</h1>
+<span class="kicker">Your data, your control</span>
+<h1 style="margin-top:8px">Delete your SALUS account</h1>
 <p class="updated">SALUS app by Dheeraj Nallamotu</p>
 
 <h2>Option 1: in the app (instant)</h2>
 <ol>
-  <li>Open SALUS and go to the <b>Me</b> tab.</li>
-  <li>Scroll to <b>Data &amp; privacy</b>.</li>
-  <li>Tap <b>Delete my account and data</b>, then confirm.</li>
+<li>Open SALUS and go to the <b>Me</b> tab.</li>
+<li>Scroll to <b>Data &amp; privacy</b>.</li>
+<li>Tap <b>Delete my account and data</b>, then confirm.</li>
 </ol>
 <p>Your account is deleted immediately.</p>
 
@@ -52,24 +40,23 @@
 
 <h2>What gets deleted</h2>
 <ul>
-  <li>Your account (email and login)</li>
-  <li>Your profile, body details, goal and plan</li>
-  <li>All food logs, water, activity and weigh-ins</li>
-  <li>Your Circle memberships (Circles you created pass to another member, or are deleted if you were the only one)</li>
-  <li>Your AI usage counters</li>
+<li>Your account (email and login)</li>
+<li>Your profile, body details, goal and plan</li>
+<li>Everything you logged: food, water, weigh-ins, steps, workouts, sleep, focus sessions, Brain Gym scores and screen time</li>
+<li>Your to-dos, reminders and alarms (also remove the app to clear any reminders still scheduled on your phone)</li>
+<li>Your settings, breathing safety answers and health details</li>
+<li>Your Circle memberships (Circles you created pass to another member, or are deleted if you were the only one)</li>
+<li>Your AI usage counters</li>
 </ul>
 
 <h2>What we keep</h2>
 <p>Nothing that identifies you. If you bought a subscription, the payment record is kept by Google Play or the App Store under their own policies, not by us.</p>
-
 </div>
-</section>
 </main>
 <footer>
   <div class="wrap row">
-    <div class="brand" style="font-size:16px"><img src="assets/logo.svg" alt="" width="28" height="28">SALUS</div>
-    <span><a href="privacy.html" style="color:inherit">Privacy policy</a> · <a href="delete-account.html" style="color:inherit">Delete account</a></span>
-    <span>© 2026 SALUS</span>
+    <a class="brand" href="index.html" style="font-size:16px"><img src="assets/logo.svg" alt="" width="28" height="28">SALUS</a>
+    <span><a href="privacy.html">Privacy policy</a> · <a href="delete-account.html">Delete account</a> · © 2026 SALUS</span>
   </div>
 </footer>
 </body>

@@ -8,9 +8,8 @@ A plain, fast static site: one HTML page, one CSS file, one small JS file. No bu
 - `script.js`: mobile menu, copy-email button, footer year
 - `assets/`: logo, favicon, social preview image
 
-## Before going live, change these in index.html
-1. **Email**: replace every `salus.app.team@gmail.com` with your real email (use Ctrl+H in Cursor to replace all).
-2. **Instagram**: replace `@salus.app` with your real handle.
+## Look (v3, Dec 2026)
+Matches the app's living-garden design: violet night sky for the hero, garden, Mind and contact; calm paper-light for the rest. Font: Anek Latin. Colours are at the top of styles.css. `index.html` is generated from `index.tpl.html` by `build.py` (run `python build.py` after editing the template), or edit `index.html` directly.
 
 ## Run it on your computer (Cursor)
 Option A: right-click `index.html` → **Open with Live Server** (install the "Live Server" extension first).
